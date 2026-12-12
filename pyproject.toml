@@ -1,0 +1,4 @@
+[tool.pytest.ini_options]
+testpaths = ["TLC/tests"]
+pythonpath = ["TLC", "TLC/tests"]
+addopts = "-ra -p no:cacheprovider"
